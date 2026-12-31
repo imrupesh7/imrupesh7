@@ -40,17 +40,6 @@ Healthcare website focused on IVF treatments, medical services, and patient enqu
 
 🌐 [vardaanmedicalcenter.com](https://vardaanmedicalcenter.com)
 
-**Pachouli Aesthetics**  
-Aesthetics and wellness platform showcasing treatments and clinic services.
-
-🌐 [pachouli.in](https://pachouli.in)
-
-**Orange Tree Health**  
-Healthcare and aesthetics website with treatment-focused landing pages.
-
-🌐 [orangetreehealth.com](https://www.orangetreehealth.com)
-
----
 
 ### GitHub Statistics
 
