@@ -1,6 +1,6 @@
 # Hi, I'm Rupesh Jha 👋
 
-# Full-Stack Web Developer
+# Frontend Web Developer
 
 I build modern, responsive websites and web applications with a focus on clean code, practical solutions, and user experience.
 I enjoy working across frontend and backend technologies, building web platforms, integrating APIs, and exploring AI-powered solutions.
